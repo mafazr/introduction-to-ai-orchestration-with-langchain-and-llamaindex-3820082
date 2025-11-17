@@ -27,4 +27,5 @@ response = llm.chat.completions.create(
     ]
 )
 
+#just adding some comments to test a PR
 print(response.choices[0].message.content)
